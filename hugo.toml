@@ -86,8 +86,10 @@ tag = "tags"
 [outputs]
 home = ["HTML", "RSS", "JSON"]
 section = ["HTML", "RSS"]
-taxonomy = ["HTML", "RSS"]
-term = ["HTML", "RSS"]
+# タグ・カテゴリーのRSS（/tags/〜/index.xml など）は出さない（2026-12-07）。
+# タグページは noindex なのに RSS が134件もクロールされ、記事を見てもらう手間をムダにしていたため
+taxonomy = ["HTML"]
+term = ["HTML"]
 
 [sitemap]
 changefreq = "weekly"
